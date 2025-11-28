@@ -14,6 +14,12 @@
   <img src="https://i.imgur.com/your-screenshot.png" alt="Shopping Sansaar Screenshot" width="800"/>
 </div>
 
+##  Screen Shots
+
+<img width="1883" height="973" alt="image" src="https://github.com/user-attachments/assets/407b4617-ac72-44bc-9c57-9a1cca829745" />
+<img width="1863" height="990" alt="image" src="https://github.com/user-attachments/assets/87969a82-faa4-40ff-9032-b25cf373f0d9" />
+<img width="1809" height="736" alt="image" src="https://github.com/user-attachments/assets/bdb652a4-a422-4d01-ad51-7f428fe3229a" />
+
 ## ✨ Features
 
 - 🛒 **Interactive Shopping Cart** - Add, remove, and update product quantities with a smooth, animated cart interface
@@ -117,6 +123,9 @@ Distributed under the MIT License. See `LICENSE` for more information.
 Your Name - [@yourtwitter](https://twitter.com/yourusername) - your.email@example.com
 
 Project Link: [https://github.com/yourusername/shopping-sansaar](https://github.com/yourusername/shopping-sansaar)
+
+
+
 
 ## 📝 Todo
 
